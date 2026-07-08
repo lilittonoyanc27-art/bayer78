@@ -1,0 +1,6 @@
+{
+  "name": "Pasapalabra 3D — Գոռ և Գայանե",
+  "description": "Interactive Pasapalabra game with Spanish traveler questions, Armenian translations on click, and sequential 15-minute rounds for Gor and Gayane.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
